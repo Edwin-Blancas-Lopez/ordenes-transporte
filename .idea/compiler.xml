@@ -8,6 +8,7 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="driver" />
+        <module name="order" />
       </profile>
       <profile name="Annotation profile for commons" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
@@ -24,6 +25,7 @@
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="commons" options="-parameters" />
       <module name="driver" options="-parameters" />
+      <module name="order" options="-parameters" />
     </option>
   </component>
 </project>
